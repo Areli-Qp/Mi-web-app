@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up | AutoCRM</title>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+sidebar:"#0F172A",
+primary:"#2563EB",
+secondary:"#1E293B",
+accent:"#38BDF8",
+text:"#111827",
+bgmain:"#F8FAFC"
+}
+}
+}
+}
+</script>
+</head>
+
+<body class="bg-bgmain">
+
+<!-- =============================
+MAIN CONTAINER SPLIT SCREEN
+============================= -->
+<div class="flex min-h-screen">
+
+<!-- =============================
+LEFT SIDE - ILLUSTRATION / HERO
+============================= -->
+<div class="hidden md:flex w-1/2 bg-gradient-to-br from-accent to-primary items-center justify-center p-10">
+    <div class="text-white text-center space-y-6">
+        <h1 class="text-4xl font-bold">Únete a AutoCRM</h1>
+        <p class="text-lg">Gestiona leads y aumenta tus ventas automotrices</p>
+        <img src="https://undraw.co/api/illustrations/undraw_sales.svg" alt="CRM Illustration" class="w-3/4 mx-auto"/>
+    </div>
+</div>
+
+<!-- =============================
+RIGHT SIDE - FORM SIGN UP
+============================= -->
+<div class="flex w-full md:w-1/2 justify-center items-center p-10">
+    <div class="w-full max-w-md bg-white rounded-2xl shadow-2xl p-10 space-y-6">
+
+        <!-- HEADER -->
+        <h2 class="text-3xl font-bold text-center">Crear cuenta</h2>
+        <p class="text-center text-gray-500">Empieza a gestionar tus ventas automotrices</p>
+
+        <!-- FORM -->
+        <form class="space-y-5" action="/signup" method="post">
+
+            <!-- FULL NAME -->
+            <div class="relative">
+                <input name="nombre" type="text" placeholder="Nombre completo" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary pl-10">
+                <span class="absolute left-3 top-3 text-gray-400">👤</span>
+            </div>
+
+            <!-- EMAIL -->
+            <div class="relative">
+                <input name="correo" type="email" placeholder="Correo electrónico" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary pl-10">
+                <span class="absolute left-3 top-3 text-gray-400">📧</span>
+            </div>
+
+            <!-- EMPRESA -->
+            <div class="relative">
+                <input name="empresa" type="text" placeholder="Empresa / Agencia" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary pl-10">
+                <span class="absolute left-3 top-3 text-gray-400">🏢</span>
+            </div>
+
+            <!-- PASSWORD -->
+            <div class="relative">
+                <input name="password" type="password" placeholder="Contraseña" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary pl-10">
+                <span class="absolute left-3 top-3 text-gray-400">🔒</span>
+            </div>
+
+            <!-- TERMS -->
+            <div class="flex items-center gap-2 text-sm">
+                <input name="terminos" type="checkbox">
+                <label>Acepto los <a href="#" class="text-primary hover:underline">términos y condiciones</a></label>
+            </div>
+
+            <!-- BUTTON -->
+            <button class="w-full bg-primary text-white py-3 rounded-lg hover:bg-blue-700 transition font-semibold">
+                Crear cuenta
+            </button>
+
+        </form>
+
+        <!-- LOGIN LINK -->
+        <p class="text-center text-sm text-gray-500 mt-4">
+            ¿Ya tienes cuenta?
+            <a href="login.html" class="text-primary hover:underline">Iniciar sesión</a>
+        </p>
+
+    </div>
+</div>
+
+</div>
+</body>
+</html>
