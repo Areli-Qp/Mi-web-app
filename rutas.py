@@ -11,3 +11,9 @@ def crear_rutas(api):
     # La ruta de inicio
     api.add_resource(PantallaInicio, '/')
     api.add_resource(Despedida, '/adios')
+
+    #Le damos una ruta al inicio de secion
+    api.add_resource(InicioSesion, '/login')
+
+    #Le damos ruta a la pagina de crear cuenta
+    api.add_resource(CrearCuenta, '/signup')

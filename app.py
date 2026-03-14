@@ -20,6 +20,5 @@ api = Api(app)
 
 crear_rutas(api)
 
-
 app.run(port=8080, debug=True)
 # 127.0.0.1 -> LoopBack | IP local

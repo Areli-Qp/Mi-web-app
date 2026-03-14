@@ -1,86 +1,227 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CRM Automotriz - Login</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>
-    body {
-      font-family: 'Montserrat', sans-serif;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AutoCRM - CRM de Ventas Automotrices</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+sidebar:"#0F172A",
+primary:"#2563EB",
+secondary:"#1E293B",
+accent:"#38BDF8",
+text:"#111827",
+bgmain:"#F8FAFC"
+}
+}
+}
+}
+</script>
+
 </head>
 
-<body class="bg-white min-h-screen flex">
+<body class="bg-bgmain text-text">
 
-  <!-- Lado izquierdo (branding automotriz) -->
-  <div class="hidden md:flex w-1/2 bg-gradient-to-br from-red-600 to-red-800 items-center justify-center p-10">
-    <div class="text-white text-center">
-      <div class="text-6xl mb-6">🚗</div>
-      <h1 class="text-4xl font-bold mb-4">CRM Automotriz</h1>
-      <p class="text-red-100 text-lg">
-        Gestiona clientes, ventas y vehículos de manera eficiente.
-      </p>
-    </div>
-  </div>
+<!-- NAVBAR -->
 
-  <!-- Lado derecho (login) -->
-  <div class="w-full md:w-1/2 flex items-center justify-center px-6">
+<header class="bg-white border-b">
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
 
-    <div class="w-full max-w-md bg-white shadow-2xl rounded-2xl p-10 border border-gray-100">
+<h1 class="text-2xl font-bold text-secondary">
+AutoCRM
+</h1>
 
-      <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">
-        Iniciar Sesión
-      </h2>
+<nav class="space-x-6 hidden md:block">
+<a href="#" class="hover:text-primary">Características</a>
+<a href="#" class="hover:text-primary">Precios</a>
+<a href="#" class="hover:text-primary">Contacto</a>
+</nav>
 
-      <form class="space-y-6">
+<a href="login.html" class="bg-primary text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+Iniciar sesión
+</a>
 
-        <!-- Usuario -->
-        <div>
-          <label class="block text-gray-700 text-sm mb-2 font-medium">
-            Usuario
-          </label>
-          <input
-            type="text"
-            placeholder="Ingresa tu usuario"
-            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500 transition"
-          >
-        </div>
+</div>
+</header>
 
-        <!-- Contraseña -->
-        <div>
-          <label class="block text-gray-700 text-sm mb-2 font-medium">
-            Contraseña
-          </label>
-          <input
-            type="password"
-            placeholder="Ingresa tu contraseña"
-            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500 transition"
-          >
-        </div>
+<!-- HERO -->
 
-        <!-- Botón -->
-        <button
-          type="submit"
-          class="w-full py-3 bg-red-600 text-white font-semibold rounded-lg shadow-md hover:bg-red-700 hover:shadow-lg transition-all duration-300"
-        >
-          Acceder al CRM
-        </button>
+<section class="py-24">
 
-      </form>
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
 
-      <p class="text-gray-500 text-sm text-center mt-6">
-        © 2026 CRM Automotriz. Todos los derechos reservados.
-      </p>
+<div>
 
-    </div>
+<h2 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
 
-  </div>
+Gestiona tus <span class="text-primary">ventas automotrices</span> en un solo lugar
+
+</h2>
+
+<p class="text-gray-600 mb-8 text-lg">
+
+Administra leads, clientes, vehículos y oportunidades de venta desde una plataforma moderna diseñada para equipos comerciales automotrices.
+
+</p>
+
+<div class="flex gap-4">
+
+<a href="#" class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+Comenzar gratis
+</a>
+
+<a href="#" class="border border-gray-300 px-6 py-3 rounded-lg hover:bg-gray-100">
+Ver demo
+</a>
+
+</div>
+
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-8">
+
+<div class="grid grid-cols-2 gap-6 text-center">
+
+<div>
+<p class="text-3xl font-bold text-primary">120+</p>
+<p class="text-sm text-gray-500">Leads del mes</p>
+</div>
+
+<div>
+<p class="text-3xl font-bold text-primary">$350K</p>
+<p class="text-sm text-gray-500">Ventas cerradas</p>
+</div>
+
+<div>
+<p class="text-3xl font-bold text-primary">32%</p>
+<p class="text-sm text-gray-500">Conversión</p>
+</div>
+
+<div>
+<p class="text-3xl font-bold text-primary">8</p>
+<p class="text-sm text-gray-500">Vendedores</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BENEFICIOS -->
+
+<section class="py-20 bg-white">
+
+<div class="max-w-7xl mx-auto px-6 text-center">
+
+<h3 class="text-3xl font-bold mb-14">
+
+Todo lo que necesitas para vender más autos
+
+</h3>
+
+<div class="grid md:grid-cols-4 gap-10">
+
+<div>
+<div class="text-primary text-3xl mb-4">🚗</div>
+<h4 class="font-semibold mb-2">Gestión de vehículos</h4>
+<p class="text-gray-500 text-sm">Controla tu inventario de autos disponibles.</p>
+</div>
+
+<div>
+<div class="text-primary text-3xl mb-4">👥</div>
+<h4 class="font-semibold mb-2">Gestión de leads</h4>
+<p class="text-gray-500 text-sm">Organiza prospectos interesados fácilmente.</p>
+</div>
+
+<div>
+<div class="text-primary text-3xl mb-4">📊</div>
+<h4 class="font-semibold mb-2">Pipeline de ventas</h4>
+<p class="text-gray-500 text-sm">Visualiza cada etapa del proceso comercial.</p>
+</div>
+
+<div>
+<div class="text-primary text-3xl mb-4">📈</div>
+<h4 class="font-semibold mb-2">Reportes</h4>
+<p class="text-gray-500 text-sm">Analiza el rendimiento de tu equipo.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PIPELINE -->
+
+<section class="py-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<h3 class="text-3xl font-bold text-center mb-14">
+Pipeline de ventas visual
+</h3>
+
+<div class="grid md:grid-cols-5 gap-6 text-center">
+
+<div class="bg-white p-6 rounded-lg shadow">
+<p class="font-semibold">Lead</p>
+</div>
+
+<div class="bg-white p-6 rounded-lg shadow">
+<p class="font-semibold">Contactado</p>
+</div>
+
+<div class="bg-white p-6 rounded-lg shadow">
+<p class="font-semibold">Prueba de manejo</p>
+</div>
+
+<div class="bg-white p-6 rounded-lg shadow">
+<p class="font-semibold">Negociación</p>
+</div>
+
+<div class="bg-primary text-white p-6 rounded-lg shadow">
+<p class="font-semibold">Venta cerrada</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="py-20 bg-sidebar text-white text-center">
+
+<h3 class="text-3xl font-bold mb-6">
+Empieza a vender más autos hoy
+</h3>
+
+<p class="mb-8 text-gray-300">
+Centraliza tu proceso de ventas automotrices.
+</p>
+
+<a href="login.html" class="bg-primary px-8 py-3 rounded-lg hover:bg-blue-700">
+Probar AutoCRM
+</a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="bg-secondary text-gray-400 text-center py-6 text-sm">
+© 2026 AutoCRM
+</footer>
 
 </body>
 </html>
-<!--
-HTML son las siglas Hyper Text Markup Lenguaje
--->
